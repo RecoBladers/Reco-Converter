@@ -1,0 +1,31 @@
+/* ================================
+   calc3.css – Advanced Calculator Buttons
+   ================================ */
+
+.advanced-panel {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.advanced-panel button {
+  padding: 15px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background-color: #1f2937; /* dark gray */
+  color: #f8fafc; /* light text */
+  transition: 0.2s;
+}
+
+.advanced-panel button:hover {
+  background-color: #3b82f6; /* bright blue on hover */
+  color: #fff;
+}
+
+.advanced-panel button:active {
+  transform: scale(0.95);
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reco Bladers Studios</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #0f0f0f, #1a1a1a, #2d2d2d);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      overflow: hidden;
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+    }
+
+    .splash {
+      text-align: center;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    .splash h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+      color: #00ffcc;
+      text-shadow: 0 0 20px rgba(0, 255, 204, 0.6);
+      animation: glow 2s infinite alternate;
+    }
+
+    .splash h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin: 0;
+      color: #ffffff;
+    }
+
+    .splash h2 strong {
+      font-size: 2rem;
+      color: #ff0066;
+      text-shadow: 0 0 15px rgba(255, 0, 102, 0.6);
+    }
+
+    .splash p {
+      margin-top: 15px;
+      font-size: 1rem;
+      color: #aaaaaa;
+      letter-spacing: 1px;
+      animation: fadeInText 2s ease-in-out;
+    }
+
+    @keyframes glow {
+      from {
+        text-shadow: 0 0 10px #00ffcc, 0 0 20px #00ffcc, 0 0 30px #00ffcc;
+      }
+      to {
+        text-shadow: 0 0 20px #ff0066, 0 0 30px #ff0066, 0 0 40px #ff0066;
+      }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes fadeInText {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="splash">
+    <h1>Reco Bladers Studios</h1>
+    <h2>By <strong>Reco Apps</strong> A Subsidiary</h2>
+    <p>Made by Reco Apps</p>
+  </div>
+
+  <script>
+    // Splash screen timer (change 3000 to increase/decrease time in ms)
+    setTimeout(() => {
+      window.location.href = "main.html";
+    }, 3500); 
+  </script>
+  <!--- This created by Flick enjoyyy ---!>
+</body>
+</html>

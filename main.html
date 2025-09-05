@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Unit Converter</title>
+  <link rel="stylesheet" href="main.css" />
+  <link rel="stylesheet" href="calcbutton.css" />
+</head>
+<body>
+  <button id="calcbutton">Open Reco Calculator</button>
+
+
+  <!-- Converter Card -->
+  <div class="converter-card">
+    <h2>Smart Converter</h2>
+    <p class="tagline">Convert anything → instantly 🔥</p>
+
+    <!-- Input value -->
+    <input type="number" id="inputValue" placeholder="Enter value..." />
+
+    <!-- From & To dropdowns -->
+    <div class="dropdowns">
+      <select id="fromUnit">
+        <option value="">-- From Unit --</option>
+        <optgroup label="Length">
+          <option value="m">Meter (m)</option>
+          <option value="cm">Centimeter (cm)</option>
+          <option value="mm">Millimeter (mm)</option>
+          <option value="km">Kilometer (km)</option>
+          <option value="inch">Inch</option>
+          <option value="ft">Foot (ft)</option>
+          <option value="yard">Yard</option>
+        </optgroup>
+        <optgroup label="Weight">
+          <option value="kg">Kilogram (kg)</option>
+          <option value="g">Gram (g)</option>
+          <option value="mg">Milligram (mg)</option>
+          <option value="lb">Pound (lb)</option>
+          <option value="oz">Ounce (oz)</option>
+          <option value="t">Tonne (t)</option>
+          <option value="st">Stone</option>
+        </optgroup>
+        <optgroup label="Temperature">
+          <option value="c">Celsius (°C)</option>
+          <option value="f">Fahrenheit (°F)</option>
+          <option value="k">Kelvin (K)</option>
+          <option value="r">Rankine (°R)</option>
+          <option value="ré">Réaumur (°Ré)</option>
+          <option value="del">Delisle (°D)</option>
+        </optgroup>
+        <optgroup label="Volume">
+          <option value="l">Liter (L)</option>
+          <option value="ml">Milliliter (mL)</option>
+          <option value="m3">Cubic Meter (m³)</option>
+          <option value="cm3">Cubic Centimeter (cm³)</option>
+          <option value="gal">Gallon (gal)</option>
+          <option value="qt">Quart (qt)</option>
+          <option value="pt">Pint (pt)</option>
+        </optgroup>
+      </select>
+
+      <select id="toUnit">
+        <option value="">-- To Unit --</option>
+        <!-- Same groups to select destination -->
+        <optgroup label="Length">
+          <option value="m">Meter (m)</option>
+          <option value="cm">Centimeter (cm)</option>
+          <option value="mm">Millimeter (mm)</option>
+          <option value="km">Kilometer (km)</option>
+          <option value="inch">Inch</option>
+          <option value="ft">Foot (ft)</option>
+          <option value="yard">Yard</option>
+        </optgroup>
+        <optgroup label="Weight">
+          <option value="kg">Kilogram (kg)</option>
+          <option value="g">Gram (g)</option>
+          <option value="mg">Milligram (mg)</option>
+          <option value="lb">Pound (lb)</option>
+          <option value="oz">Ounce (oz)</option>
+          <option value="t">Tonne (t)</option>
+          <option value="st">Stone</option>
+        </optgroup>
+        <optgroup label="Temperature">
+          <option value="c">Celsius (°C)</option>
+          <option value="f">Fahrenheit (°F)</option>
+          <option value="k">Kelvin (K)</option>
+          <option value="r">Rankine (°R)</option>
+          <option value="ré">Réaumur (°Ré)</option>
+          <option value="del">Delisle (°D)</option>
+        </optgroup>
+        <optgroup label="Volume">
+          <option value="l">Liter (L)</option>
+          <option value="ml">Milliliter (mL)</option>
+          <option value="m3">Cubic Meter (m³)</option>
+          <option value="cm3">Cubic Centimeter (cm³)</option>
+          <option value="gal">Gallon (gal)</option>
+          <option value="qt">Quart (qt)</option>
+          <option value="pt">Pint (pt)</option>
+        </optgroup>
+      </select>
+    </div>
+
+    <!-- Convert Button -->
+    <button id="convertBtn">Convert</button>
+
+    <!-- Results Box -->
+    <div class="results" id="results"></div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="main1.js"></script>
+  <script src="main2.js"></script>
+  <script src="main3.js"></script>
+  <script src="decimal.js"></script>
+  <script src="calcbutton.js"></script>
+</body>
+</html>

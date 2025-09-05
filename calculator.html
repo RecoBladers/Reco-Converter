@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reco Calculator</title>
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="calc1.css">
+  <link rel="stylesheet" href="calc2.css">
+  <link rel="stylesheet" href="calc3.css"
+</head>
+<body>
+  <div class="calc-container">
+    <header>
+      <h1>Reco Calculator</h1>
+    </header>
+
+    <!-- Display -->
+    <input type="text" id="calcDisplay" readonly placeholder="0">
+
+    <!-- Buttons grid -->
+    <div class="buttons-grid">
+      <!-- Row 1 -->
+      <button class="func-btn" data-action="AC">AC</button>
+      <button class="func-btn" data-action="back">⌫</button>
+      <button class="func-btn" data-action="%">%</button>
+      <button class="op-btn" data-action="/">÷</button>
+
+      <!-- Row 2 -->
+      <button class="num-btn" data-action="7">7</button>
+      <button class="num-btn" data-action="8">8</button>
+      <button class="num-btn" data-action="9">9</button>
+      <button class="op-btn" data-action="*">×</button>
+
+      <!-- Row 3 -->
+      <button class="num-btn" data-action="4">4</button>
+      <button class="num-btn" data-action="5">5</button>
+      <button class="num-btn" data-action="6">6</button>
+      <button class="op-btn" data-action="-">−</button>
+
+      <!-- Row 4 -->
+      <button class="num-btn" data-action="1">1</button>
+      <button class="num-btn" data-action="2">2</button>
+      <button class="num-btn" data-action="3">3</button>
+      <button class="op-btn" data-action="+">+</button>
+
+      <!-- Row 5 -->
+      <button class="num-btn" data-action="0" style="grid-column: span 2;">0</button>
+      <button class="num-btn" data-action=".">.</button>
+      <button id="equalBtn" class="op-btn" data-action="=">=</button>
+    </div>
+
+    <!-- Toggle advanced mode -->
+    <button id="toggleAdvanced">Show Advanced</button>
+
+   <!-- Advanced functions container -->
+<div id="advancedContainer" class="advanced-container" style="display: none;">
+  <!-- Existing functions -->
+  <button class="func-btn" data-action="√">√</button>
+  <button class="func-btn" data-action="x²">x²</button>
+  <button class="func-btn" data-action="sin">sin</button>
+  <button class="func-btn" data-action="cos">cos</button>
+  <button class="func-btn" data-action="tan">tan</button>
+  <button class="func-btn" data-action="log">log</button>
+  <button class="func-btn" data-action="ln">ln</button>
+  <button class="func-btn" data-action="!">n!</button>
+
+  <!-- New functions -->
+  <button class="func-btn" data-action="x³">x³</button>
+  <button class="func-btn" data-action="1/x">1/x</button>
+  <button class="func-btn" data-action="e^x">eˣ</button>
+  <button class="func-btn" data-action="10^x">10ˣ</button>
+  <button class="func-btn" data-action="abs">abs</button>
+</div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="calc1.js"></script>
+  <script src="calc2.js"></script>
+  <script src="calc3.js"></script>
+  <script src="calc4.js"></script>
+</body>
+</html>
